@@ -11,6 +11,9 @@ Also our app supports both light and dark theme.
 # Branches and Commit log
 If you want to know about all the branches and commits that all stuffs are maintioned inside "branches.txt" file which is located inside the root folder of the project.
 
+## OpenSSF ScoreCard
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Kakadiya-Jay/AdBroker/badge)](https://scorecard.dev/viewer/?uri=github.com/Kakadiya-Jay/AdBroker)
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
