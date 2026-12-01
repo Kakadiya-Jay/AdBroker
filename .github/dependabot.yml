@@ -1,0 +1,15 @@
+# .github/dependabot.yml
+# Purpose: tells Dependabot to check this repo weekly for outdated
+# dependencies and open pull requests to update them.
+
+version: 2
+updates:
+  # Keeps the GitHub Actions used in .github/workflows/ up to date
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
+
+  # TODO: add one more block here for your language's package manager
+  # (for example "pip", "npm" or "maven"). Tell me which one you use.
